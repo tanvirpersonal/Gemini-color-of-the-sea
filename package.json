@@ -1,0 +1,14 @@
+{
+  "name": "color-of-the-sea",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node build_web.mjs",
+    "lint": "node build_web.mjs --check",
+    "start": "node server.mjs",
+    "godot": ".local_tools/bin/godot",
+    "blender": ".local_tools/bin/blender"
+  }
+}
